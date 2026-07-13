@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.9" />
+    <PackageReference Include="Microsoft.OpenApi" Version="3.7.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.2.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\modules\QrSignalSystem.Identity\QrSignalSystem.Identity.csproj" />
+    <ProjectReference Include="..\modules\QrSignalSystem.Billing\QrSignalSystem.Billing.csproj" />
+    <ProjectReference Include="..\modules\QrSignalSystem.QrManagement\QrSignalSystem.QrManagement.csproj" />
+    <ProjectReference Include="..\modules\QrSignalSystem.SignalProcessing\QrSignalSystem.SignalProcessing.csproj" />
+    <ProjectReference Include="..\modules\QrSignalSystem.Analytics\QrSignalSystem.Analytics.csproj" />
+    <ProjectReference Include="..\shared\QrSignalSystem.Shared\QrSignalSystem.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

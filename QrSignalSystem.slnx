@@ -1,0 +1,28 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="../../../../../../../../Repository/Qr Signal System/src/QrSignalSystem.Api/QrSignalSystem.Api.csproj" Id="776eba07-96d0-4e26-b13b-22d30fd07c46" />
+    <Project Path="../../../../../../../../Repository/Qr Signal System/src/QrSignalSystem.AppHost/QrSignalSystem.AppHost.csproj" Id="0e797f19-bd89-41a6-8e32-9e57b44a66f3" />
+  </Folder>
+  <Folder Name="/src/contractrs/">
+    <Project Path="../../../../../../../../Repository/Qr Signal System/src/contracts/QrSignalSystem.Billing.Contracts/QrSignalSystem.Billing.Contracts.csproj" Id="bf0b25a6-8f5d-4686-8a20-593e99c4dd2e" />
+    <Project Path="../../../../../../../../Repository/Qr Signal System/src/contracts/QrSignalSystem.Identity.Contracts/QrSignalSystem.Identity.Contracts.csproj" Id="67710c35-df9b-4f9e-a223-4f7307fcbedc" />
+    <Project Path="../../../../../../../../Repository/Qr Signal System/src/contracts/QrSignalSystem.QrManagement.Contracts/QrSignalSystem.QrManagement.Contracts.csproj" Id="b3df32a8-3ecd-4769-9eaf-5ef96506f34c" />
+    <Project Path="../../../../../../../../Repository/Qr Signal System/src/contracts/QrSignalSystem.SignalProcessing.Contracts/QrSignalSystem.SignalProcessing.Contracts.csproj" Id="0ab60b63-4259-44d0-803e-fd28c87208ac" />
+  </Folder>
+  <Folder Name="/src/modules/">
+    <Project Path="../../../../../../../../Repository/Qr Signal System/src/modules/QrSignalSystem.Analytics/QrSignalSystem.Analytics.csproj" Id="d7253525-7d34-4aec-a57c-113952a56097" />
+    <Project Path="../../../../../../../../Repository/Qr Signal System/src/modules/QrSignalSystem.Billing/QrSignalSystem.Billing.csproj" Id="6f33bb42-f06c-43e4-ba73-07d2af6bfb9b" />
+    <Project Path="../../../../../../../../Repository/Qr Signal System/src/modules/QrSignalSystem.Identity/QrSignalSystem.Identity.csproj" Id="03ba7495-b05b-4512-9f87-80c2159661ca" />
+    <Project Path="../../../../../../../../Repository/Qr Signal System/src/modules/QrSignalSystem.QrManagement/QrSignalSystem.QrManagement.csproj" Id="1f553f93-685d-4006-8fc1-42ea12220aa9" />
+    <Project Path="../../../../../../../../Repository/Qr Signal System/src/modules/QrSignalSystem.SignalProcessing/QrSignalSystem.SignalProcessing.csproj" Id="45305548-548c-4258-b745-48a7a7954a62" />
+  </Folder>
+  <Folder Name="/src/shared/">
+    <Project Path="../../../../../../../../Repository/Qr Signal System/src/shared/QrSignalSystem.Shared/QrSignalSystem.Shared.csproj" Id="879cf647-d816-4c40-9df5-8a4cfdf4f4f9" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="../../../../../../../../Repository/Qr Signal System/tests/QrSignalSystem.Billing.Tests/QrSignalSystem.Billing.Tests.csproj" Id="e15e103a-6974-47fa-98b6-032f1dedb7c8" />
+    <Project Path="../../../../../../../../Repository/Qr Signal System/tests/QrSignalSystem.Identity.Tests/QrSignalSystem.Identity.Tests.csproj" Id="a5c7247c-9456-42f7-9904-0d5429805a50" />
+    <Project Path="../../../../../../../../Repository/Qr Signal System/tests/QrSignalSystem.IntegrationTests/QrSignalSystem.IntegrationTests.csproj" Id="5c430e08-525a-4684-a0f9-791ee9d02a5b" />
+    <Project Path="../../../../../../../../Repository/Qr Signal System/tests/QrSignalSystem.QrManagement.Tests/QrSignalSystem.QrManagement.Tests.csproj" Id="69165c43-2557-46e9-8bc9-9a394615126f" />
+  </Folder>
+</Solution>

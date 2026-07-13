@@ -1,0 +1,6 @@
+@QrSignalSystem.Api_HostAddress = http://localhost:5244
+
+GET {{QrSignalSystem.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
